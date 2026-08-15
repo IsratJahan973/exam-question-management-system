@@ -16,7 +16,7 @@ Setup:
 6. Import:
    exam_question_managementsystem.sql
 7. Open:
-   http://localhost/exam_question_managementsystem/
+  This is a PHP/MySQL project and cannot be executed directly from GitHub. To run the system, download the repository, install XAMPP, import the provided SQL database, and place the project in htdocs.
 
 Login:
 For example
